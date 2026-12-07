@@ -114,7 +114,7 @@
             </p>
             <div class="hero-quick-stats">
               <div class="hero-stat">
-                <strong id="heroInventoryCount">16+</strong>
+                <strong id="heroInventoryCount">36+</strong>
                 <span>Verified Live Listings</span>
               </div>
               <div class="hero-stat">
@@ -174,18 +174,20 @@
                 <option value="All">All Body Styles</option>
                 <option value="SUV">SUV &amp; Crossover</option>
                 <option value="Sedan">Sedan</option>
-                <option value="Coupe">Sports Coupe</option>
+                <option value="Coupe">Supercar &amp; Coupe</option>
+                <option value="Convertible">Convertible &amp; Roadster</option>
+                <option value="Wagon">Performance Wagon</option>
                 <option value="Truck">Pickup Truck</option>
               </select>
             </div>
             <div class="field-group">
               <label for="heroMaxPrice">Max Budget</label>
               <select class="select" id="heroMaxPrice">
-                <option value="150000">Any Price</option>
-                <option value="40000">Under $40,000</option>
-                <option value="55000">Under $55,000</option>
-                <option value="70000">Under $70,000</option>
-                <option value="90000">Under $90,000</option>
+                <option value="400000">Any Price (Up to $400k)</option>
+                <option value="50000">Under $50,000</option>
+                <option value="80000">Under $80,000</option>
+                <option value="130000">Under $130,000</option>
+                <option value="220000">Under $220,000</option>
               </select>
             </div>
             <button class="btn btn-primary search-submit-btn" type="submit">
@@ -201,11 +203,14 @@
     <div class="body-strip">
       <div class="container body-strip-inner">
         <div class="body-pills" id="bodyStylePills">
-          <button class="body-pill active" data-body="All" type="button">All Inventory</button>
-          <button class="body-pill" data-body="SUV" type="button">SUVs &amp; Crossovers</button>
+          <button class="body-pill active" data-body="All" type="button">All Inventory (36)</button>
+          <button class="body-pill" data-luxury-quick="true" type="button">Luxury &amp; Exotics ($120k+)</button>
+          <button class="body-pill" data-body="Coupe" type="button">Supercars &amp; Coupes</button>
+          <button class="body-pill" data-body="Convertible" type="button">Convertibles</button>
+          <button class="body-pill" data-body="SUV" type="button">SUVs &amp; 4x4</button>
           <button class="body-pill" data-body="Sedan" type="button">Sedans</button>
-          <button class="body-pill" data-body="Coupe" type="button">Sports Coupes</button>
           <button class="body-pill" data-body="Truck" type="button">Pickup Trucks</button>
+          <button class="body-pill" data-body="Wagon" type="button">Wagons</button>
           <button class="body-pill" data-fuel-quick="Electric" type="button">All-Electric (EV)</button>
           <button class="body-pill" data-fuel-quick="Hybrid" type="button">Hybrids</button>
         </div>
@@ -225,13 +230,13 @@
           <div class="filter-block">
             <div class="filter-block-title">
               <span>Max Price</span>
-              <strong id="priceSliderValue">Up to $150,000</strong>
+              <strong id="priceSliderValue">Any price</strong>
             </div>
-            <input class="range-slider" id="priceRange" type="range" min="30000" max="150000" step="2500" value="150000" />
+            <input class="range-slider" id="priceRange" type="range" min="35000" max="400000" step="5000" value="400000" />
             <div class="range-labels">
-              <span>$30k</span>
-              <span>$90k</span>
-              <span>$150k+</span>
+              <span>$35k</span>
+              <span>$200k</span>
+              <span>$400k+</span>
             </div>
           </div>
 
@@ -392,6 +397,8 @@
                   <option value="SUV" selected>SUV</option>
                   <option value="Sedan">Sedan</option>
                   <option value="Coupe">Coupe</option>
+                  <option value="Convertible">Convertible</option>
+                  <option value="Wagon">Wagon</option>
                   <option value="Truck">Truck</option>
                 </select>
               </div>

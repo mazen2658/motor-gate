@@ -12,7 +12,8 @@ const state = {
     condition: "All",
     make: "All",
     bodyType: "All",
-    maxPrice: 150000,
+    minPrice: 0,
+    maxPrice: 400000,
     maxMileage: 30000,
     fuels: [],
     drivetrains: [],
@@ -142,6 +143,7 @@ function getFilteredVehicles() {
     if (f.condition !== "All" && car.condition !== f.condition) return false;
     if (f.make !== "All" && car.make !== f.make) return false;
     if (f.bodyType !== "All" && car.bodyType !== f.bodyType) return false;
+    if (car.price < f.minPrice) return false;
     if (car.price > f.maxPrice) return false;
     if (f.maxMileage < 30000 && car.mileage > f.maxMileage) return false;
     if (f.fuels.length > 0 && !f.fuels.includes(car.fuelType)) return false;
@@ -187,7 +189,8 @@ function renderActiveChips() {
   if (f.condition !== "All") chips.push({ label: f.condition, clear: () => { f.condition = "All"; syncConditionTabs(); } });
   if (f.make !== "All") chips.push({ label: `Make: ${f.make}`, clear: () => { f.make = "All"; document.getElementById("heroMake").value = "All"; } });
   if (f.bodyType !== "All") chips.push({ label: `Body: ${f.bodyType}`, clear: () => { f.bodyType = "All"; document.getElementById("heroBody").value = "All"; syncBodyPills(); } });
-  if (f.maxPrice < 150000) chips.push({ label: `Max ${fmtUSD(f.maxPrice)}`, clear: () => { f.maxPrice = 150000; document.getElementById("priceRange").value = 150000; document.getElementById("heroMaxPrice").value = "150000"; updateSliderLabels(); } });
+  if (f.minPrice > 0) chips.push({ label: `Luxury & Exotics (${fmtUSD(f.minPrice)}+)`, clear: () => { f.minPrice = 0; syncBodyPills(); } });
+  if (f.maxPrice < 400000) chips.push({ label: `Max ${fmtUSD(f.maxPrice)}`, clear: () => { f.maxPrice = 400000; document.getElementById("priceRange").value = 400000; document.getElementById("heroMaxPrice").value = "400000"; updateSliderLabels(); } });
   if (f.maxMileage < 30000) chips.push({ label: `Under ${fmtNum(f.maxMileage)} mi`, clear: () => { f.maxMileage = 30000; document.getElementById("mileageRange").value = 30000; updateSliderLabels(); } });
 
   f.fuels.forEach((val) => {
@@ -318,7 +321,8 @@ function resetAllFilters() {
     condition: "All",
     make: "All",
     bodyType: "All",
-    maxPrice: 150000,
+    minPrice: 0,
+    maxPrice: 400000,
     maxMileage: 30000,
     fuels: [],
     drivetrains: [],
@@ -327,8 +331,8 @@ function resetAllFilters() {
   document.getElementById("heroKeyword").value = "";
   document.getElementById("heroMake").value = "All";
   document.getElementById("heroBody").value = "All";
-  document.getElementById("heroMaxPrice").value = "150000";
-  document.getElementById("priceRange").value = 150000;
+  document.getElementById("heroMaxPrice").value = "400000";
+  document.getElementById("priceRange").value = 400000;
   document.getElementById("mileageRange").value = 30000;
   syncConditionTabs();
   syncBodyPills();
@@ -345,11 +349,13 @@ function syncConditionTabs() {
 
 function syncBodyPills() {
   document.querySelectorAll("#bodyStylePills .body-pill").forEach((pill) => {
-    if (pill.dataset.body) {
-      const active = pill.dataset.body === state.filters.bodyType && state.filters.fuels.length === 0;
+    if (pill.dataset.luxuryQuick) {
+      pill.classList.toggle("active", state.filters.minPrice >= 120000);
+    } else if (pill.dataset.body) {
+      const active = pill.dataset.body === state.filters.bodyType && state.filters.fuels.length === 0 && state.filters.minPrice === 0;
       pill.classList.toggle("active", active);
     } else if (pill.dataset.fuelQuick) {
-      const active = state.filters.fuels.length === 1 && state.filters.fuels[0] === pill.dataset.fuelQuick;
+      const active = state.filters.fuels.length === 1 && state.filters.fuels[0] === pill.dataset.fuelQuick && state.filters.minPrice === 0;
       pill.classList.toggle("active", active);
     }
   });
@@ -370,7 +376,7 @@ function syncCheckboxes() {
 function updateSliderLabels() {
   const p = Number(document.getElementById("priceRange").value);
   const m = Number(document.getElementById("mileageRange").value);
-  document.getElementById("priceSliderValue").textContent = p >= 150000 ? "Any price" : `Up to ${fmtUSD(p)}`;
+  document.getElementById("priceSliderValue").textContent = p >= 400000 ? "Any price" : `Up to ${fmtUSD(p)}`;
   document.getElementById("mileageSliderValue").textContent = m >= 30000 ? "Any mileage" : `Under ${fmtNum(m)} mi`;
 }
 
@@ -1182,12 +1188,22 @@ function bindEvents() {
   // Body Style quick pills
   document.querySelectorAll("#bodyStylePills .body-pill").forEach((pill) => {
     pill.addEventListener("click", () => {
-      if (pill.dataset.body) {
+      if (pill.dataset.luxuryQuick) {
+        state.filters.bodyType = "All";
+        state.filters.fuels = [];
+        state.filters.minPrice = 120000;
+        state.filters.maxPrice = 400000;
+        document.getElementById("heroBody").value = "All";
+        document.getElementById("priceRange").value = 400000;
+        updateSliderLabels();
+      } else if (pill.dataset.body) {
         state.filters.bodyType = pill.dataset.body;
         state.filters.fuels = [];
+        state.filters.minPrice = 0;
         document.getElementById("heroBody").value = pill.dataset.body;
       } else if (pill.dataset.fuelQuick) {
         state.filters.bodyType = "All";
+        state.filters.minPrice = 0;
         document.getElementById("heroBody").value = "All";
         state.filters.fuels = [pill.dataset.fuelQuick];
       }
@@ -1305,7 +1321,7 @@ function bindEvents() {
   document.getElementById("finFilterCarsBtn").addEventListener("click", () => {
     const budget = Number(document.getElementById("finPrice").value) || 50000;
     resetAllFilters();
-    state.filters.maxPrice = Math.min(150000, Math.max(30000, budget));
+    state.filters.maxPrice = Math.min(400000, Math.max(35000, budget));
     document.getElementById("priceRange").value = state.filters.maxPrice;
     updateSliderLabels();
     switchView("buy", "inventoryAnchor");
