@@ -635,18 +635,35 @@ export const VEHICLES = [
 // ============================================================================
 
 export const BI_PROJECT_DATA = {
+  team: [
+    {
+      name: "Yassen Alaa El-din",
+      role: "Co-Founder & Digital Product Lead",
+      focus: "Marketplace Architecture, UX Strategy & Phase 4 Production"
+    },
+    {
+      name: "Yassin Mohamed Almaz",
+      role: "Head of Market Research & Analytics",
+      focus: "Desk Research, Field Survey Analysis & SWOT Strategy"
+    },
+    {
+      name: "Mohaned Ehab Ahmed",
+      role: "Brand Director & Marketing Strategy",
+      focus: "Audience Segmentation, Campaign Tone & Luxury Identity"
+    }
+  ],
   brand: {
     name: "Motor Gate",
     slogan: "Your Trusted Gateway to the Open Road",
-    tagline: "Verified Cars. Transparent Pricing. Zero Dealership Hassle.",
+    tagline: "Curated Luxury & Verified Vehicles. Transparent Pricing. Bespoke Concierge.",
     domain: "motorgate.com",
     course: "Business Informatics (BI) — Capstone Digital Venture Project",
     palette: [
-      { name: "Deep Navy", hex: "#0F172A", role: "Primary Brand & Trust Anchor" },
-      { name: "Motor Blue", hex: "#2563EB", role: "Interactive Actions & Highlights" },
-      { name: "Steel Slate", hex: "#475569", role: "Secondary Copy & UI Structure" },
-      { name: "Deal Emerald", hex: "#059669", role: "Verified Savings & Certified Badges" },
-      { name: "Showroom Ice", hex: "#F8FAFC", role: "Clean Marketplace Canvas" }
+      { name: "Obsidian Black", hex: "#090B10", role: "Primary Luxury Canvas" },
+      { name: "Satin Charcoal", hex: "#141924", role: "Elevated Showroom Surfaces" },
+      { name: "Champagne Gold", hex: "#D4AF37", role: "Signature Accent & Prestige Highlights" },
+      { name: "Warm Ivory", hex: "#F8F5EE", role: "Editorial Typography & Clarity" },
+      { name: "Certified Emerald", hex: "#10B981", role: "Verified Savings & 150-Pt Badges" }
     ]
   },
 

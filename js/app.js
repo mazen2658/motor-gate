@@ -631,8 +631,8 @@ function openCompareModal() {
                 (c) => `
                 <th>
                   <img src="${c.image}" alt="${c.model}" style="width:100%; height:110px; object-fit:cover; border-radius:8px; margin-bottom:8px" />
-                  <div style="font-size:0.95rem; text-transform:none">${c.year} ${c.make} ${c.model}</div>
-                  <div style="font-size:0.74rem; color:#93c5fd; font-weight:500">${c.trim}</div>
+                  <div style="font-size:0.95rem; text-transform:none; color:#f8f5ee">${c.year} ${c.make} ${c.model}</div>
+                  <div style="font-size:0.74rem; color:#e5c76b; font-weight:500">${c.trim}</div>
                 </th>
               `
               )
@@ -784,6 +784,54 @@ function updateFinanceHub() {
 
 function renderBiProjectHub() {
   const bi = BI_PROJECT_DATA;
+
+  // Project Team Roster in BI Hero
+  const teamGrid = document.getElementById("biTeamGrid");
+  if (teamGrid && bi.team) {
+    teamGrid.innerHTML = bi.team
+      .map((member) => {
+        const initials = member.name
+          .split(/\s+/)
+          .slice(0, 2)
+          .map((w) => w[0])
+          .join("")
+          .toUpperCase();
+        return `
+          <div class="team-member-card">
+            <div class="team-avatar">${initials}</div>
+            <div>
+              <h4>${member.name}</h4>
+              <div class="team-member-role">${member.role}</div>
+              <div class="team-member-focus">${member.focus}</div>
+            </div>
+          </div>
+        `;
+      })
+      .join("");
+  }
+
+  // Phase 5 Presenter Name Tags for All 3 Team Members
+  const tagsGrid = document.getElementById("biNameTagsGrid");
+  if (tagsGrid && bi.team) {
+    tagsGrid.innerHTML = bi.team
+      .map(
+        (member) => `
+        <div class="nametag-mockup">
+          <div class="nametag-header">
+            <span style="font-family:var(--font-display); font-weight:800; letter-spacing:0.08em; font-size:0.95rem">MOTOR <span style="color:#e5c76b">GATE</span></span>
+            <span style="font-size:0.68rem; color:#d4af37; font-weight:700; letter-spacing:0.08em">BI CAPSTONE</span>
+          </div>
+          <div class="nametag-body">
+            <div style="font-size:0.7rem; text-transform:uppercase; letter-spacing:0.12em; color:#94a3b8; font-weight:700">Project Presenter</div>
+            <div style="font-family:var(--font-serif); font-size:1.35rem; font-weight:700; color:#f8f5ee; margin:8px 0 6px">${member.name}</div>
+            <div style="font-size:0.8rem; color:#e5c76b; font-weight:600">${member.role}</div>
+          </div>
+          <div class="nametag-footer">Your Trusted Gateway to the Open Road</div>
+        </div>
+      `
+      )
+      .join("");
+  }
 
   // Phase 1.1 Brainstorming
   document.getElementById("biIdeasGrid").innerHTML = bi.phase1.brainstorming

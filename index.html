@@ -9,10 +9,10 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Custom SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Cpath d='M16 48V26C16 17.16 23.16 10 32 10C40.84 10 48 17.16 48 26V48' stroke='%23FFFFFF' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M24 48L30 28H34L40 48' stroke='%233B82F6' stroke-width='4.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <!-- Custom Gold & Obsidian SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090B10' stroke='%23D4AF37' stroke-width='2.5'/%3E%3Cpath d='M16 48V26C16 17.16 23.16 10 32 10C40.84 10 48 17.16 48 26V48' stroke='%23F8F5EE' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M24 48L30 28H34L40 48' stroke='%23D4AF37' stroke-width='4.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
 
   <link rel="stylesheet" href="styles/main.css" />
 </head>
@@ -57,15 +57,15 @@
     <div class="container header-inner">
       <div class="brand-lockup" data-nav="buy" role="button" tabindex="0" aria-label="Motor Gate Home">
         <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <rect width="64" height="64" rx="15" fill="#0F172A"/>
-          <path d="M15 49V26C15 16.611 22.611 9 32 9C41.389 9 49 16.611 49 26V49" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round"/>
-          <path d="M23 49L29.5 27H34.5L41 49" stroke="#3B82F6" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-          <line x1="32" y1="33" x2="32" y2="39" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
-          <line x1="32" y1="44" x2="32" y2="49" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+          <rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="#090B10" stroke="#D4AF37" stroke-width="2.2"/>
+          <path d="M15 49V26C15 16.611 22.611 9 32 9C41.389 9 49 16.611 49 26V49" stroke="#F8F5EE" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M23 49L29.5 27H34.5L41 49" stroke="#D4AF37" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="32" y1="33" x2="32" y2="39" stroke="#F3DF9A" stroke-width="2.8" stroke-linecap="round"/>
+          <line x1="32" y1="44" x2="32" y2="49" stroke="#F3DF9A" stroke-width="2.8" stroke-linecap="round"/>
         </svg>
         <div class="brand-text">
           <span class="brand-name">MOTOR <span>GATE</span></span>
-          <span class="brand-sub">Verified US Marketplace</span>
+          <span class="brand-sub">Luxury US Auto Gallery</span>
         </div>
       </div>
 
@@ -354,7 +354,7 @@
           <h1>Sell or Trade-In Your Vehicle on Motor Gate</h1>
           <p>Get an instant market-backed USD cash offer in 30 seconds, or publish your vehicle directly to the Motor Gate marketplace.</p>
         </div>
-        <button class="btn btn-outline" data-nav="buy" type="button" style="color:#0f172a">
+        <button class="btn btn-outline" data-nav="buy" type="button">
           &larr; Back to Marketplace
         </button>
       </div>
@@ -483,7 +483,7 @@
           <h1>Estimate Your Monthly Payment with Full Clarity</h1>
           <p>Model real US auto loan amortization across credit tiers, down payments, trade-in equity, and loan terms — with zero impact on your credit score.</p>
         </div>
-        <button class="btn btn-outline" data-nav="buy" type="button" style="color:#0f172a">
+        <button class="btn btn-outline" data-nav="buy" type="button">
           Browse Eligible Cars &rarr;
         </button>
       </div>
@@ -535,7 +535,7 @@
             <button class="btn btn-primary" id="finFilterCarsBtn" type="button">Show Cars in My Budget</button>
             <button class="btn btn-outline" id="finPrequalBtn" type="button">Simulate Instant Pre-Qualification</button>
           </div>
-          <div id="finPrequalMsg" class="hidden" style="margin-top:16px; padding:14px; border-radius:10px; background:#ecfdf5; border:1px solid #a7f3d0; color:#065f46; font-size:0.88rem; font-weight:600"></div>
+          <div id="finPrequalMsg" class="hidden" style="margin-top:16px; padding:14px; border-radius:10px; background:rgba(16,185,129,0.14); border:1px solid rgba(52,211,153,0.4); color:#6ee7b7; font-size:0.88rem; font-weight:600"></div>
         </div>
 
         <div class="offer-result-box">
@@ -573,21 +573,28 @@
   <section id="view-project" class="page-view hidden">
     <div class="container">
       <div class="bi-hero">
-        <div>
-          <span class="bi-hero-tag">Business Informatics (BI) &middot; Project General Guide Summer 26</span>
-          <h1>Motor Gate — Complete BI Project Documentation</h1>
-          <p>
-            Structured 1:1 with the official Project General Guide: Phase 1 (Idea Selection), Phase 2 (Desk &amp; Field Research + SWOT), Phase 3 (Target Audience &amp; Campaign Tone), Phase 4 (Brand Identity, 12-Second Logo Reveal Animation &amp; Live Website Demo), and Phase 5 (Print Flyer &amp; Name Tag).
-          </p>
+        <div class="bi-hero-top">
+          <div>
+            <span class="bi-hero-tag">Business Informatics (BI) &middot; Project General Guide Summer 26</span>
+            <h1>Motor Gate — Complete BI Project Documentation</h1>
+            <p>
+              Structured 1:1 with the official Project General Guide: Phase 1 (Idea Selection), Phase 2 (Desk &amp; Field Research + SWOT), Phase 3 (Target Audience &amp; Campaign Tone), Phase 4 (Luxury Brand Identity, 12-Second Logo Reveal Animation &amp; Live Website Demo), and Phase 5 (Print Flyer &amp; Team Name Tags).
+            </p>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap">
+            <button class="btn btn-primary" id="playRevealFromBiBtn" type="button">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Play 12s Logo Reveal
+            </button>
+            <button class="btn btn-outline" data-nav="buy" type="button">
+              Open Live Car Marketplace &rarr;
+            </button>
+          </div>
         </div>
-        <div style="display:flex; gap:10px; flex-wrap:wrap">
-          <button class="btn btn-primary" id="playRevealFromBiBtn" type="button">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-            Play 12s Logo Reveal
-          </button>
-          <button class="btn btn-outline" data-nav="buy" type="button" style="color:#0f172a">
-            Open Live Car Marketplace &rarr;
-          </button>
+
+        <div class="bi-team-panel">
+          <div class="bi-team-label">Presented By &mdash; Motor Gate BI Project Team</div>
+          <div class="bi-team-grid" id="biTeamGrid"></div>
         </div>
       </div>
 
@@ -701,28 +708,28 @@
         <div class="brand-showcase-grid">
           <div class="logo-board logo-board-light">
             <svg width="72" height="72" viewBox="0 0 64 64" fill="none">
-              <rect width="64" height="64" rx="16" fill="#0F172A"/>
-              <path d="M15 49V26C15 16.611 22.611 9 32 9C41.389 9 49 16.611 49 26V49" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round"/>
-              <path d="M23 49L29.5 27H34.5L41 49" stroke="#3B82F6" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-              <line x1="32" y1="33" x2="32" y2="39" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
-              <line x1="32" y1="44" x2="32" y2="49" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+              <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="#090B10" stroke="#D4AF37" stroke-width="2.4"/>
+              <path d="M15 49V26C15 16.611 22.611 9 32 9C41.389 9 49 16.611 49 26V49" stroke="#F8F5EE" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M23 49L29.5 27H34.5L41 49" stroke="#D4AF37" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="32" y1="33" x2="32" y2="39" stroke="#F3DF9A" stroke-width="3" stroke-linecap="round"/>
+              <line x1="32" y1="44" x2="32" y2="49" stroke="#F3DF9A" stroke-width="3" stroke-linecap="round"/>
             </svg>
-            <div style="font-family:var(--font-display); font-size:1.7rem; font-weight:800; color:#0f172a">MOTOR <span style="color:#2563eb">GATE</span></div>
-            <div style="font-size:0.86rem; color:#475569; font-weight:600">"Your Trusted Gateway to the Open Road"</div>
-            <span class="badge badge-good">Primary Light Lockup</span>
+            <div style="font-family:var(--font-display); font-size:1.7rem; font-weight:800; letter-spacing:0.08em; color:#090b10">MOTOR <span style="color:#b89027">GATE</span></div>
+            <div style="font-family:var(--font-serif); font-style:italic; font-size:0.95rem; color:#475569">"Your Trusted Gateway to the Open Road"</div>
+            <span class="badge badge-navy">Ivory Editorial Lockup</span>
           </div>
 
           <div class="logo-board logo-board-dark">
             <svg width="72" height="72" viewBox="0 0 64 64" fill="none">
-              <rect width="64" height="64" rx="16" fill="#1E3A5F"/>
-              <path d="M15 49V26C15 16.611 22.611 9 32 9C41.389 9 49 16.611 49 26V49" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round"/>
-              <path d="M23 49L29.5 27H34.5L41 49" stroke="#60A5FA" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-              <line x1="32" y1="33" x2="32" y2="39" stroke="#BFDBFE" stroke-width="3" stroke-linecap="round"/>
-              <line x1="32" y1="44" x2="32" y2="49" stroke="#BFDBFE" stroke-width="3" stroke-linecap="round"/>
+              <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="#141924" stroke="#D4AF37" stroke-width="2.4"/>
+              <path d="M15 49V26C15 16.611 22.611 9 32 9C41.389 9 49 16.611 49 26V49" stroke="#F8F5EE" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M23 49L29.5 27H34.5L41 49" stroke="#E5C76B" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="32" y1="33" x2="32" y2="39" stroke="#F3DF9A" stroke-width="3" stroke-linecap="round"/>
+              <line x1="32" y1="44" x2="32" y2="49" stroke="#F3DF9A" stroke-width="3" stroke-linecap="round"/>
             </svg>
-            <div style="font-family:var(--font-display); font-size:1.7rem; font-weight:800; color:#ffffff">MOTOR <span style="color:#60a5fa">GATE</span></div>
-            <div style="font-size:0.86rem; color:#bfdbfe; font-weight:600">"Your Trusted Gateway to the Open Road"</div>
-            <span class="badge badge-navy" style="border:1px solid rgba(255,255,255,0.2)">Reversed Navy Lockup</span>
+            <div style="font-family:var(--font-display); font-size:1.7rem; font-weight:800; letter-spacing:0.08em; color:#f8f5ee">MOTOR <span style="color:#e5c76b">GATE</span></div>
+            <div style="font-family:var(--font-serif); font-style:italic; font-size:0.95rem; color:#f3df9a">"Your Trusted Gateway to the Open Road"</div>
+            <span class="badge badge-good">Primary Obsidian &amp; Gold Lockup</span>
           </div>
         </div>
 
@@ -734,15 +741,15 @@
           <div class="reveal-beam"></div>
           <div class="reveal-center">
             <svg class="reveal-svg" viewBox="0 0 120 120" fill="none">
-              <rect x="6" y="6" width="108" height="108" rx="26" fill="rgba(15,23,42,0.85)" stroke="rgba(96,165,250,0.45)" stroke-width="2.5"/>
-              <path class="reveal-arch" d="M28 92V50C28 32.327 42.327 18 60 18C77.673 18 92 32.327 92 50V92" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
-              <path class="reveal-road" d="M43 92L55 52H65L77 92" stroke="#3B82F6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-              <line class="reveal-road" x1="60" y1="62" x2="60" y2="73" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
-              <line class="reveal-road" x1="60" y1="81" x2="60" y2="91" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
+              <rect x="6" y="6" width="108" height="108" rx="26" fill="rgba(9,11,16,0.92)" stroke="rgba(212,175,55,0.65)" stroke-width="2.5"/>
+              <path class="reveal-arch" d="M28 92V50C28 32.327 42.327 18 60 18C77.673 18 92 32.327 92 50V92" stroke="#F8F5EE" stroke-width="7.5" stroke-linecap="round"/>
+              <path class="reveal-road" d="M43 92L55 52H65L77 92" stroke="#D4AF37" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+              <line class="reveal-road" x1="60" y1="62" x2="60" y2="73" stroke="#F3DF9A" stroke-width="5" stroke-linecap="round"/>
+              <line class="reveal-road" x1="60" y1="81" x2="60" y2="91" stroke="#F3DF9A" stroke-width="5" stroke-linecap="round"/>
             </svg>
             <div class="reveal-title">MOTOR <span>GATE</span></div>
             <div class="reveal-slogan">Your Trusted Gateway to the Open Road</div>
-            <div class="reveal-url">MOTORGATE.COM &middot; VERIFIED US AUTO MARKETPLACE</div>
+            <div class="reveal-url">MOTORGATE.COM &middot; BESPOKE LUXURY US AUTO GALLERY</div>
           </div>
 
           <div class="reveal-controls">
@@ -773,39 +780,28 @@
           </button>
         </div>
 
-        <div class="print-grid">
+        <div class="print-stack">
           <div class="flyer-mockup">
             <div>
-              <span class="badge badge-great" style="margin-bottom:12px">Launch Event Promotional Flyer</span>
-              <h3 style="font-size:1.7rem; color:#fff; margin-bottom:8px">Drive Smarter with Motor Gate</h3>
-              <p style="color:#bfdbfe; font-size:0.92rem; max-width:460px">
-                Discover 150-point inspected sedans, SUVs, trucks, and EVs across the United States with upfront USD market deal ratings and 7-day money-back protection.
+              <span class="badge badge-good" style="margin-bottom:12px">Launch Event Promotional Flyer</span>
+              <h3 style="font-family:var(--font-serif); font-size:1.85rem; color:#f8f5ee; margin-bottom:8px">Experience Bespoke Car Buying with Motor Gate</h3>
+              <p style="color:#cbd5e1; font-size:0.92rem; max-width:560px">
+                Discover 150-point certified luxury coupes, executive SUVs, trucks, and EVs across the United States with upfront USD market deal ratings and 7-day money-back concierge protection.
               </p>
             </div>
-            <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-top:24px; border-top:1px solid rgba(255,255,255,0.16); padding-top:16px; flex-wrap:wrap; gap:12px">
+            <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-top:24px; border-top:1px solid rgba(212,175,55,0.22); padding-top:16px; flex-wrap:wrap; gap:12px">
               <div>
-                <div style="font-family:var(--font-display); font-weight:800; font-size:1.15rem">MOTOR <span style="color:#60a5fa">GATE</span></div>
+                <div style="font-family:var(--font-display); font-weight:800; letter-spacing:0.08em; font-size:1.18rem">MOTOR <span style="color:#e5c76b">GATE</span></div>
                 <div style="font-size:0.78rem; color:#94a3b8">Your Trusted Gateway to the Open Road</div>
               </div>
-              <div style="text-align:right; font-size:0.8rem; color:#dbeafe">
+              <div style="text-align:right; font-size:0.8rem; color:#f3df9a">
                 <strong>Zero Hidden Dealer Fees</strong><br />
-                Scan or Visit: motorgate.com
+                Presented by Yassen Alaa El-din &middot; Yassin Mohamed Almaz &middot; Mohaned Ehab Ahmed
               </div>
             </div>
           </div>
 
-          <div class="nametag-mockup">
-            <div class="nametag-header">
-              <span style="font-family:var(--font-display); font-weight:800; font-size:1rem">MOTOR <span style="color:#60a5fa">GATE</span></span>
-              <span style="font-size:0.7rem; color:#93c5fd; font-weight:700">BI CAPSTONE</span>
-            </div>
-            <div class="nametag-body">
-              <div style="font-size:0.72rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--slate-500); font-weight:700">Project Presenter</div>
-              <div style="font-family:var(--font-display); font-size:1.5rem; font-weight:800; color:var(--navy-900); margin:6px 0">Alaa — BI Student</div>
-              <div style="font-size:0.84rem; color:var(--blue-600); font-weight:600">Founder &amp; Digital Product Lead</div>
-            </div>
-            <div class="nametag-footer">Your Trusted Gateway to the Open Road</div>
-          </div>
+          <div class="nametags-grid" id="biNameTagsGrid"></div>
         </div>
       </article>
     </div>
@@ -856,10 +852,10 @@
        LOGO REVEAL FULLSCREEN CINEMATIC MODAL
        ======================================================================== -->
   <div class="modal-backdrop hidden" id="revealModal" role="dialog" aria-modal="true" aria-label="Motor Gate Logo Reveal">
-    <div class="modal-dialog" style="max-width:780px; background:#0b1220; border:1px solid rgba(96,165,250,0.3)">
-      <div class="modal-header" style="background:rgba(11,18,32,0.95); border-color:rgba(255,255,255,0.1); color:#fff">
-        <h3 style="font-size:1.05rem; color:#fff">Motor Gate — 12-Second Official Logo Reveal</h3>
-        <button class="modal-close" id="closeRevealModal" type="button" aria-label="Close" style="background:rgba(255,255,255,0.12); color:#fff">&times;</button>
+    <div class="modal-dialog" style="max-width:780px; background:#090b10; border:1px solid rgba(212,175,55,0.45)">
+      <div class="modal-header" style="background:rgba(9,11,16,0.96); border-color:rgba(212,175,55,0.2); color:#f8f5ee">
+        <h3 style="font-size:1.05rem; color:#f3df9a">Motor Gate — 12-Second Official Logo Reveal</h3>
+        <button class="modal-close" id="closeRevealModal" type="button" aria-label="Close" style="background:rgba(212,175,55,0.14); color:#f3df9a">&times;</button>
       </div>
       <div class="modal-body" style="padding:0">
         <div class="reveal-stage" id="modalRevealStage" style="border:none; border-radius:0; min-height:390px">
@@ -867,15 +863,15 @@
           <div class="reveal-beam"></div>
           <div class="reveal-center">
             <svg class="reveal-svg" viewBox="0 0 120 120" fill="none">
-              <rect x="6" y="6" width="108" height="108" rx="26" fill="rgba(15,23,42,0.9)" stroke="rgba(96,165,250,0.5)" stroke-width="2.5"/>
-              <path class="reveal-arch" d="M28 92V50C28 32.327 42.327 18 60 18C77.673 18 92 32.327 92 50V92" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
-              <path class="reveal-road" d="M43 92L55 52H65L77 92" stroke="#3B82F6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-              <line class="reveal-road" x1="60" y1="62" x2="60" y2="73" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
-              <line class="reveal-road" x1="60" y1="81" x2="60" y2="91" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
+              <rect x="6" y="6" width="108" height="108" rx="26" fill="rgba(9,11,16,0.92)" stroke="rgba(212,175,55,0.65)" stroke-width="2.5"/>
+              <path class="reveal-arch" d="M28 92V50C28 32.327 42.327 18 60 18C77.673 18 92 32.327 92 50V92" stroke="#F8F5EE" stroke-width="7.5" stroke-linecap="round"/>
+              <path class="reveal-road" d="M43 92L55 52H65L77 92" stroke="#D4AF37" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+              <line class="reveal-road" x1="60" y1="62" x2="60" y2="73" stroke="#F3DF9A" stroke-width="5" stroke-linecap="round"/>
+              <line class="reveal-road" x1="60" y1="81" x2="60" y2="91" stroke="#F3DF9A" stroke-width="5" stroke-linecap="round"/>
             </svg>
             <div class="reveal-title">MOTOR <span>GATE</span></div>
             <div class="reveal-slogan">Your Trusted Gateway to the Open Road</div>
-            <div class="reveal-url">MOTORGATE.COM &middot; VERIFIED US AUTO MARKETPLACE</div>
+            <div class="reveal-url">MOTORGATE.COM &middot; BESPOKE LUXURY US AUTO GALLERY</div>
           </div>
           <div class="reveal-controls">
             <button class="btn btn-primary btn-sm" id="replayModalRevealBtn" type="button">Replay (12s)</button>
@@ -913,12 +909,12 @@
       <div class="footer-grid">
         <div class="footer-col">
           <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px">
-            <svg width="34" height="34" viewBox="0 0 64 64" fill="none">
-              <rect width="64" height="64" rx="14" fill="#1E3A5F"/>
-              <path d="M15 49V26C15 16.611 22.611 9 32 9C41.389 9 49 16.611 49 26V49" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
-              <path d="M23 49L29.5 27H34.5L41 49" stroke="#60A5FA" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <svg width="36" height="36" viewBox="0 0 64 64" fill="none">
+              <rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="#141924" stroke="#D4AF37" stroke-width="2.4"/>
+              <path d="M15 49V26C15 16.611 22.611 9 32 9C41.389 9 49 16.611 49 26V49" stroke="#F8F5EE" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M23 49L29.5 27H34.5L41 49" stroke="#D4AF37" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-            <span style="font-family:var(--font-display); font-size:1.25rem; font-weight:800; color:#fff">MOTOR <span style="color:#60a5fa">GATE</span></span>
+            <span style="font-family:var(--font-display); font-size:1.25rem; font-weight:800; letter-spacing:0.08em; color:#f8f5ee">MOTOR <span style="color:#e5c76b">GATE</span></span>
           </div>
           <p style="font-size:0.86rem; color:#94a3b8; max-width:340px; margin-bottom:14px">
             Your Trusted Gateway to the Open Road. Verified US car marketplace with upfront USD market deal ratings, 150-point inspection transparency, and instant financing tools.
@@ -959,8 +955,8 @@
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; 2026 Motor Gate Automotive Inc. &middot; Business Informatics Capstone Project</span>
-        <span>All prices in USD &middot; Verified Demo Inventory</span>
+        <span>&copy; 2026 Motor Gate Automotive Inc. &middot; BI Team: Yassen Alaa El-din, Yassin Mohamed Almaz &amp; Mohaned Ehab Ahmed</span>
+        <span>All prices in USD &middot; Verified Luxury Gallery</span>
       </div>
     </div>
   </footer>
