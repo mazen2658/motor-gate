@@ -2,7 +2,7 @@
 // MOTOR GATE — Realistic US Car Marketplace Inventory & BI Project Dataset
 // ============================================================================
 
-export const VEHICLES = [
+window.VEHICLES = [
   {
     id: "mg-101",
     year: 2024,
@@ -1492,7 +1492,7 @@ export const VEHICLES = [
 // Phases 1, 2, 3, 4 & Bonus Phase 5 Print Materials
 // ============================================================================
 
-export const BI_PROJECT_DATA = {
+window.BI_PROJECT_DATA = {
   team: [
     {
       name: "Yassen Alaa El-din",

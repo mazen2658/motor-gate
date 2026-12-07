@@ -1,4 +1,5 @@
-import { VEHICLES, BI_PROJECT_DATA } from "./data.js";
+const VEHICLES = window.VEHICLES || [];
+const BI_PROJECT_DATA = window.BI_PROJECT_DATA || {};
 
 // ============================================================================
 // APPLICATION STATE
