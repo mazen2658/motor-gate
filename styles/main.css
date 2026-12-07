@@ -2177,6 +2177,58 @@ a {
   text-align: right;
 }
 
+/* Phase 4.3 Guerrilla Marketing & Packaging Gallery */
+.guerrilla-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.guerrilla-card {
+  background: var(--obsidian-850);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.guerrilla-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold-400);
+}
+
+.guerrilla-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+.guerrilla-card figcaption {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.guerrilla-card figcaption strong {
+  font-size: 0.9rem;
+  color: var(--gold-300);
+}
+
+.guerrilla-card figcaption span {
+  font-size: 0.8rem;
+  color: var(--platinum-300);
+}
+
+@media (max-width: 920px) {
+  .guerrilla-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Phase 5 Print Materials Preview */
 .print-stack {
   display: flex;
