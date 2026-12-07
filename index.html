@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Motor Gate — Verified US Car Marketplace | Buy, Compare &amp; Finance</title>
+  <meta name="description" content="Motor Gate is your trusted gateway to the open road. Browse verified US cars with transparent USD pricing, market deal ratings, 150-point inspection reports, and instant financing tools." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Custom SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Cpath d='M16 48V26C16 17.16 23.16 10 32 10C40.84 10 48 17.16 48 26V48' stroke='%23FFFFFF' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M24 48L30 28H34L40 48' stroke='%233B82F6' stroke-width='4.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <!-- ========================================================================
+       TOP TRUST UTILITY BAR
+       ======================================================================== -->
+  <div class="top-utility">
+    <div class="container top-utility-inner">
+      <div class="utility-trust">
+        <span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          150-Point Verified Inspections
+        </span>
+        <span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          7-Day Money-Back Guarantee
+        </span>
+        <span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Nationwide US Delivery · USD Pricing
+        </span>
+      </div>
+      <div class="utility-actions">
+        <button class="utility-link" id="openRevealTopBtn" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          Watch 12s Logo Reveal
+        </button>
+        <span style="opacity:0.35">|</span>
+        <button class="utility-link" data-nav="project" type="button">
+          BI Project Presentation (Phases 1–4) &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       STICKY HEADER
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-lockup" data-nav="buy" role="button" tabindex="0" aria-label="Motor Gate Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="64" height="64" rx="15" fill="#0F172A"/>
+          <path d="M15 49V26C15 16.611 22.611 9 32 9C41.389 9 49 16.611 49 26V49" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round"/>
+          <path d="M23 49L29.5 27H34.5L41 49" stroke="#3B82F6" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="32" y1="33" x2="32" y2="39" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+          <line x1="32" y1="44" x2="32" y2="49" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">MOTOR <span>GATE</span></span>
+          <span class="brand-sub">Verified US Marketplace</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <button class="nav-btn active" data-nav="buy" type="button">Buy Cars</button>
+        <button class="nav-btn" data-nav="sell" type="button">Sell / Trade-In</button>
+        <button class="nav-btn" data-nav="finance" type="button">Financing</button>
+        <button class="nav-btn nav-bi" data-nav="project" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          BI Project Brief
+        </button>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-pill-btn" id="openSavedBtn" type="button" aria-label="Saved Garage">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span>Saved</span>
+          <span class="count-badge" id="savedCountBadge">0</span>
+        </button>
+        <button class="btn btn-primary btn-sm" data-nav="sell" type="button">List Your Car</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       VIEW 1: BUY CARS MARKETPLACE (DEFAULT HOME VIEW)
+       ======================================================================== -->
+  <main id="view-buy">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-photo" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-top-grid">
+          <div>
+            <div class="hero-eyebrow">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+              Your Trusted Gateway to the Open Road
+            </div>
+            <h1>Shop Verified Cars with <span>Upfront USD Pricing</span></h1>
+            <p class="hero-lead">
+              Compare inspected new, certified pre-owned, and electric vehicles across major US cities. Every Motor Gate listing includes live market deal ratings, transparent financing, and zero hidden dealer fees.
+            </p>
+            <div class="hero-quick-stats">
+              <div class="hero-stat">
+                <strong id="heroInventoryCount">16+</strong>
+                <span>Verified Live Listings</span>
+              </div>
+              <div class="hero-stat">
+                <strong>150-Pt</strong>
+                <span>Certified Inspection</span>
+              </div>
+              <div class="hero-stat">
+                <strong>$2,340</strong>
+                <span>Avg. Savings vs. Market</span>
+              </div>
+              <div class="hero-stat">
+                <strong>4.9 / 5</strong>
+                <span>Verified Buyer Rating</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured Deal Card in Hero -->
+          <div class="hero-showcase-card" id="heroFeaturedCard">
+            <img class="hero-showcase-img" src="assets/images/porsche-911.jpg" alt="2024 Porsche 911 Carrera" />
+            <div class="hero-showcase-meta">
+              <div>
+                <span class="badge badge-great" style="margin-bottom:6px">Featured Spotlight</span>
+                <h4>2024 Porsche 911 Carrera</h4>
+                <p>4,120 mi &middot; Miami, FL &middot; 1 Owner</p>
+              </div>
+              <div class="hero-showcase-price">
+                <strong>$118,900</strong>
+                <span>$3,500 below market</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Multi-Field Hero Search Box -->
+        <div class="hero-search-card">
+          <div class="search-tabs" id="heroConditionTabs">
+            <button class="search-tab active" data-condition="All" type="button">All Vehicles</button>
+            <button class="search-tab" data-condition="New" type="button">New Cars</button>
+            <button class="search-tab" data-condition="Certified Pre-Owned" type="button">Certified Pre-Owned</button>
+            <button class="search-tab" data-condition="Used" type="button">Used Cars</button>
+          </div>
+          <form class="search-form-grid" id="heroSearchForm">
+            <div class="field-group">
+              <label for="heroKeyword">Search Make, Model, or City</label>
+              <input class="input" id="heroKeyword" type="text" placeholder="e.g. Porsche, Tesla, Austin, Hybrid..." />
+            </div>
+            <div class="field-group">
+              <label for="heroMake">Make</label>
+              <select class="select" id="heroMake">
+                <option value="All">All Makes</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="heroBody">Body Style</label>
+              <select class="select" id="heroBody">
+                <option value="All">All Body Styles</option>
+                <option value="SUV">SUV &amp; Crossover</option>
+                <option value="Sedan">Sedan</option>
+                <option value="Coupe">Sports Coupe</option>
+                <option value="Truck">Pickup Truck</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="heroMaxPrice">Max Budget</label>
+              <select class="select" id="heroMaxPrice">
+                <option value="150000">Any Price</option>
+                <option value="40000">Under $40,000</option>
+                <option value="55000">Under $55,000</option>
+                <option value="70000">Under $70,000</option>
+                <option value="90000">Under $90,000</option>
+              </select>
+            </div>
+            <button class="btn btn-primary search-submit-btn" type="submit">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              Search Cars
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Body Style Filter Strip -->
+    <div class="body-strip">
+      <div class="container body-strip-inner">
+        <div class="body-pills" id="bodyStylePills">
+          <button class="body-pill active" data-body="All" type="button">All Inventory</button>
+          <button class="body-pill" data-body="SUV" type="button">SUVs &amp; Crossovers</button>
+          <button class="body-pill" data-body="Sedan" type="button">Sedans</button>
+          <button class="body-pill" data-body="Coupe" type="button">Sports Coupes</button>
+          <button class="body-pill" data-body="Truck" type="button">Pickup Trucks</button>
+          <button class="body-pill" data-fuel-quick="Electric" type="button">All-Electric (EV)</button>
+          <button class="body-pill" data-fuel-quick="Hybrid" type="button">Hybrids</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Marketplace Layout -->
+    <section class="marketplace-section" id="inventoryAnchor">
+      <div class="container marketplace-layout">
+        <!-- Left Filter Sidebar -->
+        <aside class="filter-sidebar" aria-label="Vehicle Filters">
+          <div class="filter-header">
+            <h3>Refine Results</h3>
+            <button class="reset-link" id="resetFiltersBtn" type="button">Reset All</button>
+          </div>
+
+          <div class="filter-block">
+            <div class="filter-block-title">
+              <span>Max Price</span>
+              <strong id="priceSliderValue">Up to $150,000</strong>
+            </div>
+            <input class="range-slider" id="priceRange" type="range" min="30000" max="150000" step="2500" value="150000" />
+            <div class="range-labels">
+              <span>$30k</span>
+              <span>$90k</span>
+              <span>$150k+</span>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <div class="filter-block-title">
+              <span>Max Mileage</span>
+              <strong id="mileageSliderValue">Any mileage</strong>
+            </div>
+            <input class="range-slider" id="mileageRange" type="range" min="5000" max="30000" step="2500" value="30000" />
+            <div class="range-labels">
+              <span>5k mi</span>
+              <span>15k mi</span>
+              <span>30k+ mi</span>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <div class="filter-block-title"><span>Fuel &amp; Powertrain</span></div>
+            <div class="check-list" id="fuelCheckboxes">
+              <label class="check-item"><input type="checkbox" value="Gasoline" /> Gasoline</label>
+              <label class="check-item"><input type="checkbox" value="Hybrid" /> Hybrid / Plug-In</label>
+              <label class="check-item"><input type="checkbox" value="Electric" /> All-Electric (EV)</label>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <div class="filter-block-title"><span>Drivetrain</span></div>
+            <div class="check-list" id="drivetrainCheckboxes">
+              <label class="check-item"><input type="checkbox" value="AWD" /> All-Wheel Drive (AWD)</label>
+              <label class="check-item"><input type="checkbox" value="4WD" /> 4-Wheel Drive (4WD)</label>
+              <label class="check-item"><input type="checkbox" value="RWD" /> Rear-Wheel Drive (RWD)</label>
+              <label class="check-item"><input type="checkbox" value="FWD" /> Front-Wheel Drive (FWD)</label>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <div class="filter-block-title"><span>Deal Rating</span></div>
+            <div class="check-list" id="dealCheckboxes">
+              <label class="check-item"><input type="checkbox" value="Great Deal" /> Great Deal (Below Market)</label>
+              <label class="check-item"><input type="checkbox" value="Good Deal" /> Good Deal</label>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Right Inventory Listing Area -->
+        <div>
+          <div class="results-toolbar">
+            <div class="results-title">
+              <h2 id="resultsCountHeading">16 Verified Vehicles Available</h2>
+              <p>Real-time USD pricing &middot; Click any vehicle for 150-point inspection &amp; financing calculator</p>
+            </div>
+            <div class="sort-controls">
+              <label for="sortSelect">Sort by:</label>
+              <select class="select" id="sortSelect">
+                <option value="featured">Best Match</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="savings-desc">Biggest Savings Below Market</option>
+                <option value="mileage-asc">Lowest Mileage</option>
+                <option value="year-desc">Newest Year</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="active-chips" id="activeFilterChips"></div>
+          <div class="vehicle-grid" id="vehicleGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Value Proposition Section -->
+    <section class="trust-section">
+      <div class="container">
+        <div class="section-header-center">
+          <h2>Why Drivers Choose Motor Gate</h2>
+          <p>Built from buyer research to eliminate dealership guesswork with verified inspections, real market pricing, and instant digital financing.</p>
+        </div>
+        <div class="trust-grid">
+          <div class="trust-card">
+            <div class="trust-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h4>150-Point Certification</h4>
+            <p>Every vehicle passes comprehensive mechanical, frame, road-test, and EV battery-health diagnostics before listing.</p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h4>Live Market Deal Ratings</h4>
+            <p>We benchmark every car against real US market averages so you instantly see exact dollar savings with zero haggling.</p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            </div>
+            <h4>Transparent Financing</h4>
+            <p>Model down payment, trade-in credit, APR, and term length in real time before ever speaking to a dealer.</p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+            </div>
+            <h4>7-Day Return Guarantee</h4>
+            <p>Test drive in your real daily routine. Return within 7 days or 250 miles for a full, no-questions refund.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       VIEW 2: SELL / TRADE-IN ESTIMATOR & LIVE LISTING PUBLISHER
+       ======================================================================== -->
+  <section id="view-sell" class="page-view hidden">
+    <div class="container">
+      <div class="page-banner">
+        <div>
+          <span class="bi-hero-tag">Instant Valuation &amp; Listing</span>
+          <h1>Sell or Trade-In Your Vehicle on Motor Gate</h1>
+          <p>Get an instant market-backed USD cash offer in 30 seconds, or publish your vehicle directly to the Motor Gate marketplace.</p>
+        </div>
+        <button class="btn btn-outline" data-nav="buy" type="button" style="color:#0f172a">
+          &larr; Back to Marketplace
+        </button>
+      </div>
+
+      <div class="two-col-panel">
+        <div class="card-box">
+          <h3>Enter Your Vehicle Details</h3>
+          <form id="sellEstimatorForm">
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="sellYear">Model Year</label>
+                <select class="select" id="sellYear">
+                  <option value="2025">2025</option>
+                  <option value="2024" selected>2024</option>
+                  <option value="2023">2023</option>
+                  <option value="2022">2022</option>
+                  <option value="2021">2021</option>
+                  <option value="2020">2020</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="sellMake">Make</label>
+                <input class="input" id="sellMake" type="text" value="BMW" required placeholder="e.g. Toyota, BMW, Ford" />
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="sellModel">Model &amp; Trim</label>
+                <input class="input" id="sellModel" type="text" value="X5 xDrive40i" required placeholder="e.g. Camry XSE" />
+              </div>
+              <div class="field-group">
+                <label for="sellBody">Body Style</label>
+                <select class="select" id="sellBody">
+                  <option value="SUV" selected>SUV</option>
+                  <option value="Sedan">Sedan</option>
+                  <option value="Coupe">Coupe</option>
+                  <option value="Truck">Truck</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="sellMileage">Current Mileage (mi)</label>
+                <input class="input" id="sellMileage" type="number" min="0" max="200000" value="18500" required />
+              </div>
+              <div class="field-group">
+                <label for="sellFuel">Fuel Type</label>
+                <select class="select" id="sellFuel">
+                  <option value="Gasoline" selected>Gasoline</option>
+                  <option value="Hybrid">Hybrid</option>
+                  <option value="Electric">Electric</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="sellCondition">Condition</label>
+                <select class="select" id="sellCondition">
+                  <option value="excellent" selected>Excellent (Showroom Clean)</option>
+                  <option value="good">Good (Minor Wear)</option>
+                  <option value="fair">Fair (Needs Light Reconditioning)</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="sellCity">US City &amp; State</label>
+                <input class="input" id="sellCity" type="text" value="Austin, TX" required placeholder="e.g. Seattle, WA" />
+              </div>
+            </div>
+
+            <div class="field-group" style="margin-bottom:18px">
+              <label for="sellAskingPrice">Your Asking Price (USD) — optional for live listing</label>
+              <input class="input" id="sellAskingPrice" type="number" min="5000" max="250000" value="54900" />
+            </div>
+
+            <div style="display:flex; gap:12px; flex-wrap:wrap">
+              <button class="btn btn-navy" type="submit">Calculate Instant Offer</button>
+              <button class="btn btn-primary" id="publishListingBtn" type="button">Publish Live to Marketplace</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="offer-result-box" id="sellOfferResult">
+          <span class="badge badge-great">Live Market Estimate</span>
+          <h3 style="color:#fff; margin-top:12px" id="offerCarName">2024 BMW X5 xDrive40i</h3>
+          <div class="offer-amount" id="offerCashAmount">$52,850</div>
+          <p class="offer-range" id="offerRangeText">Private-Party Market Range: $54,200 – $57,900</p>
+
+          <div class="offer-breakdown">
+            <div class="offer-breakdown-row">
+              <span>Base Market Valuation</span>
+              <strong id="offerBaseVal">$56,000</strong>
+            </div>
+            <div class="offer-breakdown-row">
+              <span>Mileage &amp; Condition Adjustment</span>
+              <strong id="offerAdjVal">-$3,150</strong>
+            </div>
+            <div class="offer-breakdown-row">
+              <span>Motor Gate Instant Trade-In Bonus</span>
+              <strong style="color:#6ee7b7">+$750 Tax Credit Eligible</strong>
+            </div>
+            <div class="offer-breakdown-row">
+              <span>Offer Lock Guarantee</span>
+              <strong>Valid 7 Days / 250 Miles</strong>
+            </div>
+          </div>
+
+          <p style="font-size:0.82rem; color:#94a3b8">
+            Click <strong>"Publish Live to Marketplace"</strong> on the left to add your car immediately to the Buy Cars inventory so you can test searching, comparing, and financing it live.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       VIEW 3: FINANCING & AFFORDABILITY HUB
+       ======================================================================== -->
+  <section id="view-finance" class="page-view hidden">
+    <div class="container">
+      <div class="page-banner">
+        <div>
+          <span class="bi-hero-tag">Auto Financing Hub</span>
+          <h1>Estimate Your Monthly Payment with Full Clarity</h1>
+          <p>Model real US auto loan amortization across credit tiers, down payments, trade-in equity, and loan terms — with zero impact on your credit score.</p>
+        </div>
+        <button class="btn btn-outline" data-nav="buy" type="button" style="color:#0f172a">
+          Browse Eligible Cars &rarr;
+        </button>
+      </div>
+
+      <div class="two-col-panel">
+        <div class="card-box">
+          <h3>Auto Loan Calculator</h3>
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label for="finPrice">Vehicle Price ($)</label>
+              <input class="input" id="finPrice" type="number" value="48200" min="5000" max="250000" step="500" />
+            </div>
+            <div class="field-group">
+              <label for="finDown">Down Payment ($)</label>
+              <input class="input" id="finDown" type="number" value="8000" min="0" max="150000" step="500" />
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label for="finTrade">Trade-In Value ($)</label>
+              <input class="input" id="finTrade" type="number" value="5000" min="0" max="100000" step="500" />
+            </div>
+            <div class="field-group">
+              <label for="finCredit">Estimated Credit Score</label>
+              <select class="select" id="finCredit">
+                <option value="5.49">Excellent (740+) — 5.49% APR</option>
+                <option value="6.49" selected>Good (680–739) — 6.49% APR</option>
+                <option value="8.25">Fair (620–679) — 8.25% APR</option>
+                <option value="11.50">Rebuilding (&lt;620) — 11.50% APR</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label for="finTerm">Loan Term</label>
+              <select class="select" id="finTerm">
+                <option value="36">36 Months (3 Years)</option>
+                <option value="48">48 Months (4 Years)</option>
+                <option value="60" selected>60 Months (5 Years)</option>
+                <option value="72">72 Months (6 Years)</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="finTax">Est. State Sales Tax (%)</label>
+              <input class="input" id="finTax" type="number" value="6.5" min="0" max="12" step="0.25" />
+            </div>
+          </div>
+          <div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap">
+            <button class="btn btn-primary" id="finFilterCarsBtn" type="button">Show Cars in My Budget</button>
+            <button class="btn btn-outline" id="finPrequalBtn" type="button">Simulate Instant Pre-Qualification</button>
+          </div>
+          <div id="finPrequalMsg" class="hidden" style="margin-top:16px; padding:14px; border-radius:10px; background:#ecfdf5; border:1px solid #a7f3d0; color:#065f46; font-size:0.88rem; font-weight:600"></div>
+        </div>
+
+        <div class="offer-result-box">
+          <span class="badge badge-good">Estimated Monthly Payment</span>
+          <div class="offer-amount" id="finMonthlyOut">$739<span style="font-size:1.1rem; font-weight:600">/mo</span></div>
+          <p class="offer-range" id="finSubtitleOut">For 60 months at 6.49% APR</p>
+
+          <div class="offer-breakdown">
+            <div class="offer-breakdown-row">
+              <span>Amount Financed (incl. Est. Tax)</span>
+              <strong id="finLoanAmt">$38,008</strong>
+            </div>
+            <div class="offer-breakdown-row">
+              <span>Total Interest Over Loan Term</span>
+              <strong id="finTotalInterest">$6,332</strong>
+            </div>
+            <div class="offer-breakdown-row">
+              <span>Total Cost of Vehicle</span>
+              <strong id="finTotalCost">$57,340</strong>
+            </div>
+            <div class="offer-breakdown-row">
+              <span>Motor Gate Doc &amp; Hidden Fees</span>
+              <strong style="color:#6ee7b7">$0 Hidden Markups</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       VIEW 4: BI PROJECT PRESENTATION BRIEF (PHASES 1 – 4 + PRINT MATERIALS)
+       Follows Project General Guide Summer 26 to the tee!
+       ======================================================================== -->
+  <section id="view-project" class="page-view hidden">
+    <div class="container">
+      <div class="bi-hero">
+        <div>
+          <span class="bi-hero-tag">Business Informatics (BI) &middot; Project General Guide Summer 26</span>
+          <h1>Motor Gate — Complete BI Project Documentation</h1>
+          <p>
+            Structured 1:1 with the official Project General Guide: Phase 1 (Idea Selection), Phase 2 (Desk &amp; Field Research + SWOT), Phase 3 (Target Audience &amp; Campaign Tone), Phase 4 (Brand Identity, 12-Second Logo Reveal Animation &amp; Live Website Demo), and Phase 5 (Print Flyer &amp; Name Tag).
+          </p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap">
+          <button class="btn btn-primary" id="playRevealFromBiBtn" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Play 12s Logo Reveal
+          </button>
+          <button class="btn btn-outline" data-nav="buy" type="button" style="color:#0f172a">
+            Open Live Car Marketplace &rarr;
+          </button>
+        </div>
+      </div>
+
+      <!-- Sticky Phase Jump Bar -->
+      <div class="phase-nav" id="phaseNav">
+        <a class="phase-pill active" href="#phase-1">1. Idea Selection</a>
+        <a class="phase-pill" href="#phase-2">2. Research &amp; SWOT</a>
+        <a class="phase-pill" href="#phase-3">3. Audience &amp; Tone</a>
+        <a class="phase-pill" href="#phase-4">4. Brand &amp; Logo Reveal</a>
+        <a class="phase-pill" href="#phase-5">5. Print Materials</a>
+      </div>
+
+      <!-- PHASE 1: PROJECT IDEA SELECTION -->
+      <article class="bi-phase-block" id="phase-1">
+        <div class="phase-heading">
+          <div class="phase-num">1</div>
+          <div>
+            <h2>Phase 1: Project Idea Selection</h2>
+            <p>Brainstorming creative digital venture concepts and defining the problem &amp; value proposition.</p>
+          </div>
+        </div>
+
+        <h3 class="sub-task-title">1.1 Brainstorming &amp; Idea Evaluation Matrix</h3>
+        <div class="ideas-grid" id="biIdeasGrid"></div>
+
+        <h3 class="sub-task-title">1.2 Idea Justification — Problem &amp; Value Proposition</h3>
+        <div class="justification-grid" id="biJustificationGrid"></div>
+      </article>
+
+      <!-- PHASE 2: RESEARCH -->
+      <article class="bi-phase-block" id="phase-2">
+        <div class="phase-heading">
+          <div class="phase-num">2</div>
+          <div>
+            <h2>Phase 2: Research (Desk, Field Survey &amp; SWOT Analysis)</h2>
+            <p>Market overview, competitor benchmarking, user survey insights (n = 184), and strategic SWOT matrix.</p>
+          </div>
+        </div>
+
+        <h3 class="sub-task-title">2.1 Desk Research — US Automotive Retail Market &amp; Existing Solutions</h3>
+        <p id="biDeskOverview" style="color:var(--slate-700); font-size:0.94rem"></p>
+        <div class="kpi-strip" id="biDeskKpis"></div>
+
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Platform</th>
+                <th>Pricing Transparency</th>
+                <th>Vehicle Inspection</th>
+                <th>Comparison Experience</th>
+                <th>UX &amp; Clarity</th>
+              </tr>
+            </thead>
+            <tbody id="biCompetitorBody"></tbody>
+          </table>
+        </div>
+
+        <h3 class="sub-task-title">2.2 Field Research (Survey Analysis &amp; Live Interactive Poll)</h3>
+        <div class="survey-grid">
+          <div class="card-box" style="padding:20px">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; flex-wrap:wrap; gap:8px">
+              <strong style="color:var(--navy-900)">Top Requested Features by Car Buyers</strong>
+              <span class="badge badge-good" id="surveySampleBadge">n = 184 Respondents</span>
+            </div>
+            <div id="biSurveyBars"></div>
+          </div>
+
+          <div class="live-poll-card">
+            <h4 style="color:var(--navy-900); margin-bottom:6px">Live Survey Participation</h4>
+            <p style="font-size:0.83rem; color:var(--slate-600); margin-bottom:14px">
+              What matters most to you when buying a car online? Cast a vote to update our Field Research data live:
+            </p>
+            <div id="livePollOptions"></div>
+            <p id="livePollFeedback" style="font-size:0.78rem; color:var(--emerald-700); font-weight:600; margin-top:8px"></p>
+          </div>
+        </div>
+
+        <h3 class="sub-task-title">2.3 SWOT Analysis</h3>
+        <div class="swot-grid" id="biSwotGrid"></div>
+      </article>
+
+      <!-- PHASE 3: PLANNING -->
+      <article class="bi-phase-block" id="phase-3">
+        <div class="phase-heading">
+          <div class="phase-num">3</div>
+          <div>
+            <h2>Phase 3: Planning (Target Audience Segmentation &amp; Campaign Tone)</h2>
+            <p>Defining buyer segments by age, gender, and social/income level alongside a unified communication voice.</p>
+          </div>
+        </div>
+
+        <h3 class="sub-task-title">3.1 Target Audience Segmentation</h3>
+        <div class="segments-grid" id="biSegmentsGrid"></div>
+
+        <h3 class="sub-task-title">3.2 Unified Campaign Tone</h3>
+        <div id="biToneContainer"></div>
+      </article>
+
+      <!-- PHASE 4: PRODUCTION (BRAND IDENTITY, LOGO REVEAL & WEBSITE DEMO) -->
+      <article class="bi-phase-block" id="phase-4">
+        <div class="phase-heading">
+          <div class="phase-num">4</div>
+          <div>
+            <h2>Phase 4: Production — Brand Identity, 12s Logo Reveal &amp; Website Demo</h2>
+            <p>Logo, Name, Slogan, interactive 12-second Logo Reveal Animation, and full live e-commerce marketplace.</p>
+          </div>
+        </div>
+
+        <h3 class="sub-task-title">4.1 Logo, Name, Slogan &amp; Color System</h3>
+        <div class="brand-showcase-grid">
+          <div class="logo-board logo-board-light">
+            <svg width="72" height="72" viewBox="0 0 64 64" fill="none">
+              <rect width="64" height="64" rx="16" fill="#0F172A"/>
+              <path d="M15 49V26C15 16.611 22.611 9 32 9C41.389 9 49 16.611 49 26V49" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round"/>
+              <path d="M23 49L29.5 27H34.5L41 49" stroke="#3B82F6" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="32" y1="33" x2="32" y2="39" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+              <line x1="32" y1="44" x2="32" y2="49" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <div style="font-family:var(--font-display); font-size:1.7rem; font-weight:800; color:#0f172a">MOTOR <span style="color:#2563eb">GATE</span></div>
+            <div style="font-size:0.86rem; color:#475569; font-weight:600">"Your Trusted Gateway to the Open Road"</div>
+            <span class="badge badge-good">Primary Light Lockup</span>
+          </div>
+
+          <div class="logo-board logo-board-dark">
+            <svg width="72" height="72" viewBox="0 0 64 64" fill="none">
+              <rect width="64" height="64" rx="16" fill="#1E3A5F"/>
+              <path d="M15 49V26C15 16.611 22.611 9 32 9C41.389 9 49 16.611 49 26V49" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round"/>
+              <path d="M23 49L29.5 27H34.5L41 49" stroke="#60A5FA" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="32" y1="33" x2="32" y2="39" stroke="#BFDBFE" stroke-width="3" stroke-linecap="round"/>
+              <line x1="32" y1="44" x2="32" y2="49" stroke="#BFDBFE" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <div style="font-family:var(--font-display); font-size:1.7rem; font-weight:800; color:#ffffff">MOTOR <span style="color:#60a5fa">GATE</span></div>
+            <div style="font-size:0.86rem; color:#bfdbfe; font-weight:600">"Your Trusted Gateway to the Open Road"</div>
+            <span class="badge badge-navy" style="border:1px solid rgba(255,255,255,0.2)">Reversed Navy Lockup</span>
+          </div>
+        </div>
+
+        <div class="swatches-grid" id="biSwatchesGrid"></div>
+
+        <h3 class="sub-task-title">4.2 Logo Reveal Animation (12 Seconds — Highlighted Requirement)</h3>
+        <div class="reveal-stage" id="inlineRevealStage">
+          <div class="reveal-grid-lines"></div>
+          <div class="reveal-beam"></div>
+          <div class="reveal-center">
+            <svg class="reveal-svg" viewBox="0 0 120 120" fill="none">
+              <rect x="6" y="6" width="108" height="108" rx="26" fill="rgba(15,23,42,0.85)" stroke="rgba(96,165,250,0.45)" stroke-width="2.5"/>
+              <path class="reveal-arch" d="M28 92V50C28 32.327 42.327 18 60 18C77.673 18 92 32.327 92 50V92" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+              <path class="reveal-road" d="M43 92L55 52H65L77 92" stroke="#3B82F6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+              <line class="reveal-road" x1="60" y1="62" x2="60" y2="73" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
+              <line class="reveal-road" x1="60" y1="81" x2="60" y2="91" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+            <div class="reveal-title">MOTOR <span>GATE</span></div>
+            <div class="reveal-slogan">Your Trusted Gateway to the Open Road</div>
+            <div class="reveal-url">MOTORGATE.COM &middot; VERIFIED US AUTO MARKETPLACE</div>
+          </div>
+
+          <div class="reveal-controls">
+            <button class="btn btn-primary btn-sm" id="playInlineRevealBtn" type="button">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Play 12s Reveal
+            </button>
+            <div class="reveal-progress-wrap">
+              <div class="reveal-progress-fill" id="inlineRevealProgress"></div>
+            </div>
+            <span class="reveal-time" id="inlineRevealTime">00:12 / 00:12</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- PHASE 5 BONUS: PRINT MATERIALS (FLYER & NAME TAG) -->
+      <article class="bi-phase-block" id="phase-5">
+        <div class="phase-heading" style="justify-content:space-between; flex-wrap:wrap">
+          <div style="display:flex; align-items:center; gap:14px">
+            <div class="phase-num">5</div>
+            <div>
+              <h2>Phase 5 (Bonus): Print Materials — Event Flyer &amp; Name Tag</h2>
+              <p>Print-ready promotional collateral styled with the exact Motor Gate identity.</p>
+            </div>
+          </div>
+          <button class="btn btn-outline btn-sm no-print" onclick="window.print()" type="button">
+            Print / Save as PDF
+          </button>
+        </div>
+
+        <div class="print-grid">
+          <div class="flyer-mockup">
+            <div>
+              <span class="badge badge-great" style="margin-bottom:12px">Launch Event Promotional Flyer</span>
+              <h3 style="font-size:1.7rem; color:#fff; margin-bottom:8px">Drive Smarter with Motor Gate</h3>
+              <p style="color:#bfdbfe; font-size:0.92rem; max-width:460px">
+                Discover 150-point inspected sedans, SUVs, trucks, and EVs across the United States with upfront USD market deal ratings and 7-day money-back protection.
+              </p>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-top:24px; border-top:1px solid rgba(255,255,255,0.16); padding-top:16px; flex-wrap:wrap; gap:12px">
+              <div>
+                <div style="font-family:var(--font-display); font-weight:800; font-size:1.15rem">MOTOR <span style="color:#60a5fa">GATE</span></div>
+                <div style="font-size:0.78rem; color:#94a3b8">Your Trusted Gateway to the Open Road</div>
+              </div>
+              <div style="text-align:right; font-size:0.8rem; color:#dbeafe">
+                <strong>Zero Hidden Dealer Fees</strong><br />
+                Scan or Visit: motorgate.com
+              </div>
+            </div>
+          </div>
+
+          <div class="nametag-mockup">
+            <div class="nametag-header">
+              <span style="font-family:var(--font-display); font-weight:800; font-size:1rem">MOTOR <span style="color:#60a5fa">GATE</span></span>
+              <span style="font-size:0.7rem; color:#93c5fd; font-weight:700">BI CAPSTONE</span>
+            </div>
+            <div class="nametag-body">
+              <div style="font-size:0.72rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--slate-500); font-weight:700">Project Presenter</div>
+              <div style="font-family:var(--font-display); font-size:1.5rem; font-weight:800; color:var(--navy-900); margin:6px 0">Alaa — BI Student</div>
+              <div style="font-size:0.84rem; color:var(--blue-600); font-weight:600">Founder &amp; Digital Product Lead</div>
+            </div>
+            <div class="nametag-footer">Your Trusted Gateway to the Open Road</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       STICKY COMPARISON BAR (SHOWS WHEN 1-3 CARS SELECTED)
+       ======================================================================== -->
+  <div class="compare-bar hidden" id="compareBar" role="region" aria-label="Vehicle Comparison Bar">
+    <div style="font-size:0.84rem; font-weight:700">Compare (<span id="compareCount">0</span>/3)</div>
+    <div class="compare-thumbs" id="compareThumbs"></div>
+    <div style="display:flex; gap:8px">
+      <button class="btn btn-primary btn-sm" id="openCompareModalBtn" type="button">Compare Side-by-Side</button>
+      <button class="btn btn-ghost btn-sm" id="clearCompareBtn" type="button" style="color:#cbd5e1">Clear</button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       VEHICLE DETAIL MODAL (SPECS + 150-PT REPORT + LOAN CALC + TEST DRIVE)
+       ======================================================================== -->
+  <div class="modal-backdrop hidden" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h3 id="detailModalTitle" style="font-size:1.25rem; color:var(--navy-900)">Vehicle Details</h3>
+          <p id="detailModalSubtitle" style="font-size:0.84rem; color:var(--slate-500)"></p>
+        </div>
+        <button class="modal-close" id="closeDetailModal" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SIDE-BY-SIDE COMPARISON MODAL
+       ======================================================================== -->
+  <div class="modal-backdrop hidden" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="compareModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="compareModalTitle" style="font-size:1.25rem; color:var(--navy-900)">Side-by-Side Vehicle Comparison</h3>
+        <button class="modal-close" id="closeCompareModal" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="compareModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       LOGO REVEAL FULLSCREEN CINEMATIC MODAL
+       ======================================================================== -->
+  <div class="modal-backdrop hidden" id="revealModal" role="dialog" aria-modal="true" aria-label="Motor Gate Logo Reveal">
+    <div class="modal-dialog" style="max-width:780px; background:#0b1220; border:1px solid rgba(96,165,250,0.3)">
+      <div class="modal-header" style="background:rgba(11,18,32,0.95); border-color:rgba(255,255,255,0.1); color:#fff">
+        <h3 style="font-size:1.05rem; color:#fff">Motor Gate — 12-Second Official Logo Reveal</h3>
+        <button class="modal-close" id="closeRevealModal" type="button" aria-label="Close" style="background:rgba(255,255,255,0.12); color:#fff">&times;</button>
+      </div>
+      <div class="modal-body" style="padding:0">
+        <div class="reveal-stage" id="modalRevealStage" style="border:none; border-radius:0; min-height:390px">
+          <div class="reveal-grid-lines"></div>
+          <div class="reveal-beam"></div>
+          <div class="reveal-center">
+            <svg class="reveal-svg" viewBox="0 0 120 120" fill="none">
+              <rect x="6" y="6" width="108" height="108" rx="26" fill="rgba(15,23,42,0.9)" stroke="rgba(96,165,250,0.5)" stroke-width="2.5"/>
+              <path class="reveal-arch" d="M28 92V50C28 32.327 42.327 18 60 18C77.673 18 92 32.327 92 50V92" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+              <path class="reveal-road" d="M43 92L55 52H65L77 92" stroke="#3B82F6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+              <line class="reveal-road" x1="60" y1="62" x2="60" y2="73" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
+              <line class="reveal-road" x1="60" y1="81" x2="60" y2="91" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+            <div class="reveal-title">MOTOR <span>GATE</span></div>
+            <div class="reveal-slogan">Your Trusted Gateway to the Open Road</div>
+            <div class="reveal-url">MOTORGATE.COM &middot; VERIFIED US AUTO MARKETPLACE</div>
+          </div>
+          <div class="reveal-controls">
+            <button class="btn btn-primary btn-sm" id="replayModalRevealBtn" type="button">Replay (12s)</button>
+            <div class="reveal-progress-wrap">
+              <div class="reveal-progress-fill" id="modalRevealProgress"></div>
+            </div>
+            <span class="reveal-time" id="modalRevealTime">00:00 / 00:12</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SAVED GARAGE DRAWER
+       ======================================================================== -->
+  <div class="drawer-backdrop hidden" id="savedDrawer" role="dialog" aria-modal="true" aria-label="Saved Garage">
+    <div class="drawer-panel">
+      <div class="modal-header">
+        <h3 style="font-size:1.12rem; color:var(--navy-900)">My Saved Garage</h3>
+        <button class="modal-close" id="closeSavedDrawer" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div class="drawer-body" id="savedDrawerBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px">
+            <svg width="34" height="34" viewBox="0 0 64 64" fill="none">
+              <rect width="64" height="64" rx="14" fill="#1E3A5F"/>
+              <path d="M15 49V26C15 16.611 22.611 9 32 9C41.389 9 49 16.611 49 26V49" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+              <path d="M23 49L29.5 27H34.5L41 49" stroke="#60A5FA" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span style="font-family:var(--font-display); font-size:1.25rem; font-weight:800; color:#fff">MOTOR <span style="color:#60a5fa">GATE</span></span>
+          </div>
+          <p style="font-size:0.86rem; color:#94a3b8; max-width:340px; margin-bottom:14px">
+            Your Trusted Gateway to the Open Road. Verified US car marketplace with upfront USD market deal ratings, 150-point inspection transparency, and instant financing tools.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Marketplace</h4>
+          <ul class="footer-links">
+            <li><button data-nav="buy" type="button">Browse All Cars</button></li>
+            <li><button data-quick-body="SUV" type="button">SUVs &amp; Crossovers</button></li>
+            <li><button data-quick-body="Sedan" type="button">Luxury &amp; Daily Sedans</button></li>
+            <li><button data-quick-body="Truck" type="button">Pickup Trucks</button></li>
+            <li><button data-quick-fuel="Electric" type="button">Electric Vehicles (EV)</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Buyer Tools</h4>
+          <ul class="footer-links">
+            <li><button data-nav="sell" type="button">Sell / Trade-In Valuation</button></li>
+            <li><button data-nav="finance" type="button">Auto Loan Calculator</button></li>
+            <li><button id="footerSavedBtn" type="button">Saved Garage</button></li>
+            <li><button id="footerRevealBtn" type="button">Watch 12s Logo Reveal</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>BI Project Brief</h4>
+          <ul class="footer-links">
+            <li><button data-nav="project" data-phase="phase-1" type="button">Phase 1: Idea Selection</button></li>
+            <li><button data-nav="project" data-phase="phase-2" type="button">Phase 2: Research &amp; SWOT</button></li>
+            <li><button data-nav="project" data-phase="phase-3" type="button">Phase 3: Audience &amp; Tone</button></li>
+            <li><button data-nav="project" data-phase="phase-4" type="button">Phase 4: Brand &amp; Reveal</button></li>
+            <li><button data-nav="project" data-phase="phase-5" type="button">Phase 5: Print Flyer</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Motor Gate Automotive Inc. &middot; Business Informatics Capstone Project</span>
+        <span>All prices in USD &middot; Verified Demo Inventory</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
